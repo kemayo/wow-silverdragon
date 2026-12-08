@@ -20,6 +20,9 @@ ns.RegisterPoints(ns.SEARINGGORGE, {
 		-- [14403740, 14403780, 14403880, 14603700, 14603780, 29402660, 29802660, 30202600, 30602600]
 		quest=nil,
 		npc=8282,
+		loot={
+			282633, -- Mastrogonde's Sinister Gown
+		},
 	},
 	[43203400] = { label="Lieutenant Skarresh",
 		quest=nil,
@@ -61,5 +64,8 @@ ns.RegisterPoints(ns.SEARINGGORGE, {
 		-- [29206080, 30005080]
 		quest=nil,
 		npc=8278,
+		loot={
+			282088, -- Heart of Smoldar
+		},
 	},
 })

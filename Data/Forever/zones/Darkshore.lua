@@ -15,12 +15,18 @@ ns.RegisterPoints(ns.DARKSHORE, {
 		loot={
 			284187, -- Crazed Firecaller's Cloak
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[37406180] = { label="Flagglemurk the Cruel",
 		quest=nil,
 		npc=7015,
 		loot={
 			284185, -- Greymist Gauntlets
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[42806100] = { label="Lady Moongazer",
@@ -29,6 +35,9 @@ ns.RegisterPoints(ns.DARKSHORE, {
 		npc=2184,
 		loot={
 			284193, -- Moongazer's Wand
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[59202200] = { label="Lady Vespira",
@@ -52,6 +61,9 @@ ns.RegisterPoints(ns.DARKSHORE, {
 		npc=7017,
 		loot={
 			284177, -- Sinslayer's Smasher
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[39603820] = { label="Shadowclaw",

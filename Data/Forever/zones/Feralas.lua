@@ -35,6 +35,9 @@ ns.RegisterPoints(ns.FERALAS, {
 		-- [24807280, 25207240, 26406580, 26606580, 27206880, 27606900, 28006780]
 		quest=nil,
 		npc=5343,
+		loot={
+			284850, -- Naga Caster's Staff
+		},
 	},
 	[62603000] = { label="Mushgog",
 		-- [62402940, 62403020, 62603000, 62802920]
@@ -44,6 +47,7 @@ ns.RegisterPoints(ns.FERALAS, {
 			13028, -- Bludstone Hammer
 			23199, -- Totem of the Storm
 			23197, -- Idol of the Moon
+			{277558,quest=99234,}, -- Mushgog's Crown of Thorns
 		},
 	},
 	[68004800] = { label="Old Grizzlegut",
@@ -74,6 +78,9 @@ ns.RegisterPoints(ns.FERALAS, {
 	[79003860] = { label="Snarler",
 		quest=nil,
 		npc=5356,
+		loot={
+			285043, -- Snarling Fang
+		},
 	},
 	[62403010] = { label="The Razza",
 		-- [62403000, 62603000]

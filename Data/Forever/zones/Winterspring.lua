@@ -16,6 +16,9 @@ ns.RegisterPoints(ns.WINTERSPRING, {
 	[57804940] = { label="General Colbatann",
 		quest=nil,
 		npc=10196,
+		loot={
+			284257, -- Icesworn Decapitator
+		},
 	},
 	[67803740] = { label="Grizzle Snowpaw",
 		-- [67003520, 67003580, 67003740, 67203760, 67803740, 68403800, 69203840, 69203860, 69603820]
@@ -36,12 +39,17 @@ ns.RegisterPoints(ns.WINTERSPRING, {
 	[54008460] = { label="Lady Hederine",
 		quest=nil,
 		npc=10201,
+		loot={
+			284231, -- Sayaad Charm
+		},
 	},
 	[39203780] = { label="Mezzir the Howler",
 		quest=nil,
 		npc=10197,
 		loot={
 			284262, -- Howling Hide
+		},
+		loot_shared={
 			285284, -- Balanced Knives
 		},
 	},
@@ -52,5 +60,8 @@ ns.RegisterPoints(ns.WINTERSPRING, {
 	[52001400] = { label="Rak'shiri",
 		quest=nil,
 		npc=10200,
+		loot={
+			284266, -- Wintersaber Hide Lined Gloves
+		},
 	},
 })

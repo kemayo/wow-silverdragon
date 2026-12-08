@@ -18,10 +18,16 @@ ns.RegisterPoints(ns.TANARIS, {
 	[56407200] = { label="Haarka the Ravenous",
 		quest=nil,
 		npc=8205,
+		loot={
+			286570, -- Silithid Flesh Bindings
+		},
 	},
 	[40002840] = { label="Jin'Zallah the Sandbringer",
 		quest=nil,
 		npc=8200,
+		loot={
+			286552, -- Sandcaster's Mantle
+		},
 	},
 	[74404620] = { label="Kregg Keelhaul",
 		-- [72404640, 72404680, 72604680, 74404620, 74404740, 74804740, 74804760, 75204580, 75804560, 76004500]
@@ -39,6 +45,9 @@ ns.RegisterPoints(ns.TANARIS, {
 	[32604420] = { label="Soriid the Devourer",
 		quest=nil,
 		npc=8204,
+		loot={
+			286571, -- Silithid Hauberk
+		},
 	},
 	[53004560] = { label="Soul of Tanaris",
 		-- [50603040, 50604720, 51004060, 53004560, 53204740, 53804820]

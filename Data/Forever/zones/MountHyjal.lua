@@ -28,6 +28,9 @@ ns.RegisterPoints(ns.MOUNTHYJAL, {
 		-- [21405800, 22605280, 22605660, 22805580, 23004880, 23605480, 24004920, 26005300, 27605420]
 		quest=nil,
 		npc=249226,
+		loot={
+			281600, -- Wail of Death
+		},
 	},
 	[48003100] = { label="Jezerelle the Swaying",
 		-- [47603240, 48003100, 48403040]
@@ -42,6 +45,9 @@ ns.RegisterPoints(ns.MOUNTHYJAL, {
 		-- [54006880, 54606780]
 		quest=nil,
 		npc=263935,
+		loot={
+			281598, -- Rusthowl's Worn Collar
+		},
 	},
 	[51407260] = { label="Overseer Myoleth",
 		-- [50607400, 51207240, 51407260, 51607280, 52007220]

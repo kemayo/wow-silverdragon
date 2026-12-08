@@ -1,7 +1,7 @@
 local myname, ns = ...
 
 ns.RegisterPoints(ns.STORMWINDCITY, {
-	[64406680] = { label="Sewer Beast",
+	[70106540] = { label="Sewer Beast",
 		quest=nil,
 		npc=3581,
 		loot={

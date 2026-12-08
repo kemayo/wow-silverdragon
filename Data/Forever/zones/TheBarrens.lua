@@ -40,6 +40,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		loot={
 			7559, -- Runic Cane
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[47506190] = { label="Brontus",
 		-- [46306090, 46606730, 46606750, 47006640, 47406140, 47506190, 47606140]
@@ -86,6 +89,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 			4768, -- Adept's Gloves
 			4771, -- Harvest Cloak
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[56200870] = { label="Engineer Whirleygig",
 		-- [56100830, 56200870, 56700880]
@@ -93,6 +99,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		npc=5836,
 		loot={
 			285366, -- Whirleygig's Supply Stash
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[56200860] = { label="Foreman Grills",
@@ -102,6 +111,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		loot={
 			285351, -- Foreman's Enforcers
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[43204860] = { label="Geopriest Gukk'rok",
 		-- [41004520, 41604560, 43204800, 43204860, 43405200, 43604820, 43605200, 44805180, 45005140]
@@ -109,6 +121,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		npc=5863,
 		loot={
 			1539, -- Gnarled Hermit's Staff
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[46503930] = { label="Gesharahan",
@@ -174,12 +189,18 @@ ns.RegisterPoints(ns.THEBARRENS, {
 			5111, -- Rathorian's Cape
 			5112, -- Ritual Blade
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[54904370] = { label="Rocklance",
 		quest=nil,
 		npc=5841,
 		loot={
 			285339, -- Centaur War Chain
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[44606980] = { label="Silithid Harvester",
@@ -197,6 +218,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		loot={
 			285345, -- Feather Padded Treads
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[56400840] = { label="Sludge Beast",
 		-- [56400740, 56400840, 56400860, 56600740, 56600850, 56800830]
@@ -205,12 +229,18 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		loot={
 			286535, -- Sludge-Stained Band
 		},
+		loot_shared={
+			285282, -- Jagged Knives
+		},
 	},
 	[40602360] = { label="Snort the Heckler",
 		quest=nil,
 		npc=5829,
 		loot={
 			286536, -- Heckler's Hide
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[42202440] = { label="Stonearm",
@@ -219,6 +249,9 @@ ns.RegisterPoints(ns.THEBARRENS, {
 		npc=5837,
 		loot={
 			1355, -- Buckskin Cape
+		},
+		loot_shared={
+			285282, -- Jagged Knives
 		},
 	},
 	[60403300] = { label="Swiftmane",

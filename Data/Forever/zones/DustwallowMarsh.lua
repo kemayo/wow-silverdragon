@@ -4,6 +4,9 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 	[43007780] = { label="Brimgore",
 		quest=nil,
 		npc=4339,
+		loot={
+			285063, -- Black Brood Battleguards
+		},
 	},
 	[59400960] = { label="Burgle Eye",
 		-- [57301700, 57501720, 59000900, 59400960, 62001920, 62400820, 62600800]
@@ -11,6 +14,9 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 		npc=14230,
 		loot={
 			285095, -- Twitching Eye
+		},
+		loot_shared={
+			285283, -- Serrated Axes
 		},
 	},
 	[31002060] = { label="Darkmist Widow",
@@ -28,12 +34,18 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 		loot={
 			285100, -- Serrated Raptor Teeth
 		},
+		loot_shared={
+			285283, -- Serrated Axes
+		},
 	},
 	[39601900] = { label="Drogoth the Roamer",
 		quest=nil,
 		npc=14231,
 		loot={
 			285089, -- Swamp Roamer's Band
+		},
+		loot_shared={
+			285283, -- Serrated Axes
 		},
 	},
 	[53406540] = { label="Hayoc",
@@ -51,6 +63,9 @@ ns.RegisterPoints(ns.DUSTWALLOWMARSH, {
 	[36606260] = { label="Oozeworm",
 		quest=nil,
 		npc=14237,
+		loot={
+			285088, -- Ooze Dripping Robes
+		},
 	},
 	[46405480] = { label="Ripscale",
 		quest=nil,

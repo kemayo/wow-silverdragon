@@ -32,5 +32,8 @@ ns.RegisterPoints(ns.UNGOROCRATER, {
 		-- [68401240, 68401320, 68401440, 68401460, 68601320, 68601400, 68601460, 68801180, 69001560]
 		quest=nil,
 		npc=6585,
+		loot={
+			286619, -- Big Basher's Belt
+		},
 	},
 })

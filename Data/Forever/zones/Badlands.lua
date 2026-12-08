@@ -19,6 +19,9 @@ ns.RegisterPoints(ns.BADLANDS, {
 	[52802840] = { label="Broken Tooth",
 		quest=nil,
 		npc=2850,
+		loot={
+			282557, -- Broken Tooth's Flayed Hide
+		},
 	},
 	[39401920] = { label="Digmaster Shovelphlange",
 		-- [34202180, 35802200, 39401920, 40801500, 41001580]
@@ -40,6 +43,9 @@ ns.RegisterPoints(ns.BADLANDS, {
 	[41402660] = { label="Shadowforge Commander",
 		quest=nil,
 		npc=2744,
+		loot={
+			282555, -- Shadowforge Shield
+		},
 	},
 	[35604290] = { label="Siege Golem",
 		-- [34904410, 35604290, 36903980, 39404040]
@@ -57,6 +63,9 @@ ns.RegisterPoints(ns.BADLANDS, {
 	[50402720] = { label="War Golem",
 		quest=nil,
 		npc=2751,
+		loot={
+			282551, -- Golem Fist
+		},
 	},
 	[55606080] = { label="Zaricotl",
 		quest=nil,
@@ -64,6 +73,9 @@ ns.RegisterPoints(ns.BADLANDS, {
 		loot={
 			282558, -- Firebird's Cowl
 			282559, -- Fallen Adventurer's Femur
+		},
+		loot_shared={
+			285284, -- Balanced Knives
 		},
 	},
 })

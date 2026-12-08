@@ -55,10 +55,16 @@ ns.RegisterPoints(ns.THEHINTERLANDS, {
 	[50004660] = { label="The Reak",
 		quest=nil,
 		npc=8212,
+		loot={
+			284043, -- Dissolved Link Legguards
+		},
 	},
 	[34407220] = { label="Witherheart the Stalker",
 		quest=nil,
 		npc=8218,
+		loot={
+			284046, -- Witherheart's Stabber
+		},
 	},
 	[23505800] = { label="Zul'arek Hatefowler",
 		-- [23205700, 23405800, 23505800, 31805800, 32405700, 32605700]

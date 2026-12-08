@@ -73,5 +73,8 @@ ns.RegisterPoints(ns.REDRIDGEMOUNTAINS, {
 	[45602120] = { label="Volchan",
 		quest=nil,
 		npc=10119,
+		loot={
+			12828, -- Plans: Volcanic Hammer
+		},
 	},
 })

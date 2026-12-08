@@ -4,6 +4,9 @@ ns.RegisterPoints(ns.AZSHARA, {
 	[50202860] = { label="Antilos",
 		quest=nil,
 		npc=6648,
+		loot={
+			284283, -- Horn of Antilos
+		},
 	},
 	[76001820] = { label="Avalanchion",
 		quest=nil,
@@ -44,9 +47,15 @@ ns.RegisterPoints(ns.AZSHARA, {
 	[22405560] = { label="The Evalcharr",
 		quest=nil,
 		npc=8660,
+		loot={
+			284272, -- Chimaera Hide Legs
+		},
 	},
 	[16407040] = { label="Varo'then's Ghost",
 		quest=nil,
 		npc=6118,
+		loot={
+			284282, -- Queen Guard's Royal Seal
+		},
 	},
 })

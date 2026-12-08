@@ -44,6 +44,9 @@ ns.RegisterPoints(ns.THOUSANDNEEDLES, {
 		loot={
 			8224, -- Silithid Ripper
 		},
+		loot_shared={
+			285283, -- Serrated Axes
+		},
 	},
 	[71806940] = { label="Vile Sting",
 		quest=nil,

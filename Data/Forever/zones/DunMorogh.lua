@@ -8,7 +8,7 @@ ns.RegisterPoints(ns.DUNMOROGH, {
 			2069, -- Black Bear Hide Vest
 		},
 	},
-	[40404680] = { label="Edan the Howler",
+	[43544882] = { label="Edan the Howler",
 		-- [38704780, 39204740, 39404620, 39604600, 40404680, 40804700, 43404890, 43404960]
 		quest=nil,
 		npc=1137,
@@ -16,6 +16,7 @@ ns.RegisterPoints(ns.DUNMOROGH, {
 			3008, -- Wendigo Fur Cloak
 			3225, -- Bloodstained Knife
 		},
+		note="In {area:136:The Grizzled Den}",
 	},
 	[80604700] = { label="Ghostfang",
 		quest=nil,
@@ -23,6 +24,7 @@ ns.RegisterPoints(ns.DUNMOROGH, {
 		loot={
 			286751, -- Ghostfang's Steps
 		},
+		additional={74686331},
 	},
 	[24204340] = { label="Gibblewilt",
 		-- [24204340, 24204360, 24604560, 25004460, 25204440, 26403630, 26403660, 27203620, 27203660]
@@ -50,6 +52,7 @@ ns.RegisterPoints(ns.DUNMOROGH, {
 			763, -- Ice-covered Bracers
 			2254, -- Icepane Warhammer
 		},
+		note="In cave",
 	},
 	[37404260] = { label="Jorul",
 		-- [35404360, 37204240, 37404260, 37804240, 38404340, 38404360, 38604340]

@@ -35,6 +35,9 @@ ns.RegisterPoints(ns.STONETALONMOUNTAINS, {
 	[35001600] = { label="Sentinel Amarassan",
 		quest=nil,
 		npc=5916,
+		loot={
+			284403, -- Shapeshifting Sentinel's Strides
+		},
 	},
 	[29406950] = { label="Sister Riven",
 		-- [29406950, 29506930, 30306990, 31107260]

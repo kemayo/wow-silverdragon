@@ -4,10 +4,16 @@ ns.RegisterPoints(ns.SWAMPOFSORROWS, {
 	[63608640] = { label="Fingat",
 		quest=nil,
 		npc=14446,
+		loot={
+			282005, -- Saltwater Shawl
+		},
 	},
 	[93605120] = { label="Gilmorian",
 		quest=nil,
 		npc=14447,
+		loot={
+			282004, -- Flesheater's Scales
+		},
 	},
 	[69605560] = { label="Jade",
 		-- [69405560, 69605560, 69805440]
@@ -27,6 +33,9 @@ ns.RegisterPoints(ns.SWAMPOFSORROWS, {
 	[61802120] = { label="Lost One Chieftain",
 		quest=nil,
 		npc=763,
+		loot={
+			282003, -- Lost Chieftain's Greatsword
+		},
 	},
 	[64402280] = { label="Lost One Cook",
 		quest=nil,
