@@ -1,5 +1,9 @@
 # Changelog
 
+## Changed in v2026.44
+
+* Forever: a bunch of loot
+
 ## Changed in v2026.43
 
 * Update for 12.1.7
