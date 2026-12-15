@@ -530,7 +530,8 @@ PopupMixin.scripts = {
 
 		GameTooltip:AddDoubleLine(ALT_KEY_TEXT .. " + " .. escapes.leftClick .. " + " .. DRAG_MODEL, MOVE_FRAME)
 		if module:CanPoint(uiMapID) then
-			GameTooltip:AddDoubleLine(CTRL_KEY_TEXT .. " + " .. escapes.leftClick, MAP_PIN )
+			local leftClickWP = module.db.profile.leftClickWaypoint and " / " .. escapes.leftClick or ""
+			GameTooltip:AddDoubleLine(CTRL_KEY_TEXT .. " + " .. escapes.leftClick .. leftClickWP, MAP_PIN )
 		end
 		if uiMapID and x and y then
 			GameTooltip:AddDoubleLine(SHIFT_KEY_TEXT .. " + " .. escapes.leftClick, TRADESKILL_POST )
@@ -574,12 +575,12 @@ PopupMixin.scripts = {
 		if button == "RightButton" then
 			-- handled in the secure click handler
 			return
-		elseif IsControlKeyDown() then
-			module:Point(self.data)
 		elseif IsShiftKeyDown() then
 			module:SendLinkFromData(self.data)
 		elseif IsAltKeyDown() and not InCombatLockdown() then
 			module.anchor:StartMoving()
+		elseif IsControlKeyDown() or button == "LeftButton" and module.db.profile.leftClickWaypoint then
+			module:Point(self.data)
 		end
 	end,
 	OnMouseUp = function(self, button)

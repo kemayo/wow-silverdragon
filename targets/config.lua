@@ -127,6 +127,12 @@ function module:RegisterConfig()
 					order = 40,
 				},
 				closeDead = config.toggle("Close when dead", "Try to close the click-target frame when the mob dies. We'll only be able to *tell* if it dies if we're nearby and in combat. Might have to wait until you're out of combat to do the hiding.", 30),
+				mouseButtonHeader = {
+					type = "header",
+					name = "Mouse buttons",
+					order = 45,
+				},
+				leftClickWaypoint = config.toggle("Left click waypoint", "Left click will make a waypoint, in addition to targeting the rare", 46),
 				announceHeader = {
 					type = "header",
 					name = "Chat announcements",
