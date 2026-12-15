@@ -530,7 +530,8 @@ PopupMixin.scripts = {
 
 		GameTooltip:AddDoubleLine(ALT_KEY_TEXT .. " + " .. escapes.leftClick .. " + " .. DRAG_MODEL, MOVE_FRAME)
 		if module:CanPoint(uiMapID) then
-			GameTooltip:AddDoubleLine(CTRL_KEY_TEXT .. " + " .. escapes.leftClick, MAP_PIN )
+			local leftClickWP = module.db.profile.leftClickWaypoint and " / " .. escapes.leftClick or ""
+			GameTooltip:AddDoubleLine(CTRL_KEY_TEXT .. " + " .. escapes.leftClick .. leftClickWP, MAP_PIN )
 		end
 		if uiMapID and x and y then
 			GameTooltip:AddDoubleLine(SHIFT_KEY_TEXT .. " + " .. escapes.leftClick, TRADESKILL_POST )
