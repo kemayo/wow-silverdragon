@@ -19,6 +19,7 @@ module.defaults = {
 		style = "SilverDragon",
 		closeAfter = 30,
 		closeDead = true,
+		leftClickWaypoint = false,
 		stacksize = 4,
 		model = true,
 		showSource = true,

@@ -574,12 +574,12 @@ PopupMixin.scripts = {
 		if button == "RightButton" then
 			-- handled in the secure click handler
 			return
-		elseif IsControlKeyDown() then
-			module:Point(self.data)
 		elseif IsShiftKeyDown() then
 			module:SendLinkFromData(self.data)
 		elseif IsAltKeyDown() and not InCombatLockdown() then
 			module.anchor:StartMoving()
+		elseif IsControlKeyDown() or button == "LeftButton" and module.db.profile.leftClickWaypoint then
+			module:Point(self.data)
 		end
 	end,
 	OnMouseUp = function(self, button)
